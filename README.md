@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # privacy-policy-disclaimer-without-wordpress-plugin
 
@@ -30,6 +30,8 @@ WordPress privacy tools.
 - [Limitations](#limitations)
 - [FAQ](#faq)
 - [Upgrading from 1.x](#upgrading-from-1x)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -212,6 +214,22 @@ stored choice stops counting.
 Version 1.x was a small notice ("by using this site, you accept...") pasted
 into `footer.php`. Remove that snippet from the theme before adding the new
 file. The old code is in the Git history.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (article on lucasferraz.com): how measurement breaks when the server decides by cookie whether to print GTM and the CDN caches the HTML, and the browser-side fix.
+- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (article on the Lucas Ferraz SEO blog): what an SEO plugin fills in on WordPress and what it does not decide.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions): Functions and features to add to a WordPress theme's functions.php.
+- [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips): Code snippets to harden a WordPress site: .htaccess rules, functions.php and Cloudflare WAF rules, no plugin.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): GA4 report of sessions and conversions from AI assistants, by real referrer.
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 verifiable checklists (307 items) for building and running websites, each item linked to primary documentation.
 
 ## Contributing
 
