@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # privacy-policy-disclaimer-without-wordpress-plugin
 
@@ -30,6 +30,8 @@ consentimento ligado às ferramentas de privacidade do WordPress.
 - [Limitações](#limitações)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Atualizando da versão 1.x](#atualizando-da-versão-1x)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -218,6 +220,22 @@ escolha antiga continua valendo.
 A versão 1.x era um aviso simples ("ao usar este site, você aceita...")
 colado no `footer.php`. Tire esse trecho do tema antes de incluir o arquivo
 novo. O código antigo continua no histórico do Git.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (artigo no lucasferraz.com): como a medição quebra quando o servidor decide pelo cookie se imprime o GTM e a CDN cacheia o HTML, e a correção no navegador.
+- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (artigo do blog da Lucas Ferraz SEO): o que o plugin de SEO preenche no WordPress e o que ele não decide.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions): Funções e recursos para adicionar ao functions.php do tema WordPress.
+- [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips): Trechos de código para proteger um site WordPress: regras de .htaccess, functions.php e regras de WAF do Cloudflare, sem plugin.
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): Relatório do GA4 com sessões e conversões vindas de assistentes de IA, pela origem real.
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 checklists verificáveis (307 itens) para criar e manter sites, cada item ligado à documentação primária.
 
 ## Como contribuir
 
