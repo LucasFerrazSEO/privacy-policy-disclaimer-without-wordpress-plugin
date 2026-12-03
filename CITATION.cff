@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "privacy-policy-disclaimer-without-wordpress-plugin"
+abstract: "WordPress cookie consent without a plugin: one PHP file with LGPD and GDPR opt-in, CCPA opt-out, Google Consent Mode v2, Global Privacy Control, script and embed blocking and a consent log. MIT."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin"
+url: "https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/"
+keywords:
+  - ccpa
+  - consent-mode
+  - cookie-banner
+  - cookie-consent
+  - gdpr
+  - google-consent-mode-v2
+  - javascript
+  - lgpd
+  - php
+  - policy
+  - privacy
+  - wordpress

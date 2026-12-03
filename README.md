@@ -13,6 +13,8 @@ service or library. It covers opt-in consent (LGPD, GDPR), opt-out notices
 scripts and embeds until consent, and a consent log wired into the
 WordPress privacy tools.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ![Cookie banner at the bottom of a WordPress page, with Reject all, Customize and Accept all buttons, and a YouTube embed replaced by a placeholder](docs/banner-bar-en.png)
 
 ## Contents
