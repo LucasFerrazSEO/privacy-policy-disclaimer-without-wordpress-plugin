@@ -17,8 +17,25 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 
 ![Banner de cookies no rodapé de uma página WordPress, com os botões Recusar todos, Personalizar e Aceitar todos, e um vídeo do YouTube trocado por um aviso](docs/banner-barra-pt.png)
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Consentimento de cookies para WordPress sem plugin, em um único arquivo PHP incluído pelo `functions.php` do tema |
+| Para quem é | Donos de sites WordPress e desenvolvedores de temas que precisam de consentimento pela LGPD, GDPR ou CCPA/CPRA |
+| Problema que resolve | Consentimento de cookies e bloqueio de scripts sem instalar plugin nem depender de serviço externo ou biblioteca |
+| O que inclui | Modelos de consentimento prévio, de oposição e automático, Google Consent Mode v2, Global Privacy Control, bloqueio de scripts e embeds, registro de consentimento com exportação em CSV, shortcodes e API para desenvolvedores |
+| Requisitos | PHP 7.4+ e WordPress 5.9+ |
+| Onde roda | Dentro do tema WordPress, sem serviço externo, o único pedido extra é a consulta do país no modo automático, o IP completo nunca é guardado |
+| Superfícies relacionadas | Google Consent Mode v2, Google Tag Manager, GA4 |
+| Limitações | É uma ferramenta técnica, não assessoria jurídica, e a conformidade depende da configuração, da política de privacidade e do que o site faz com os dados |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | Cite this repository (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Recursos](#recursos)
 - [Instalação](#instalação)
 - [Modelos de consentimento](#modelos-de-consentimento)
