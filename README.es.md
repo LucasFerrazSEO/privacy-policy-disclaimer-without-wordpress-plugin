@@ -14,6 +14,8 @@ Consent Mode v2, Global Privacy Control, el bloqueo de scripts y embeds
 hasta el consentimiento y un registro de consentimiento conectado a las
 herramientas de privacidad de WordPress.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ![Banner de cookies en la parte inferior de una página de WordPress, con los botones Reject all, Customize y Accept all, y un embed de YouTube reemplazado por un marcador](docs/banner-bar-en.png)
 
 ## Contenido

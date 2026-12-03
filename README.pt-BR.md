@@ -13,6 +13,8 @@ oposição (CCPA/CPRA), o Google Consent Mode v2 e o Global Privacy Control.
 Também bloqueia scripts e embeds até o aceite e mantém um registro de
 consentimento ligado às ferramentas de privacidade do WordPress.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ![Banner de cookies no rodapé de uma página WordPress, com os botões Recusar todos, Personalizar e Aceitar todos, e um vídeo do YouTube trocado por um aviso](docs/banner-barra-pt.png)
 
 ## Sumário
