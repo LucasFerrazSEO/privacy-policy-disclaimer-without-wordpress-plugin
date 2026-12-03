@@ -31,7 +31,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Google Consent Mode v2, Google Tag Manager, GA4 |
 | Limitaciones | Es una herramienta técnica, no asesoramiento legal, y el cumplimiento depende de la configuración, de la política de privacidad y de lo que el sitio hace con los datos |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | Cite this repository (`CITATION.cff`) |
 
 ## Contenido
