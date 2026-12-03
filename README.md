@@ -17,8 +17,25 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 ![Cookie banner at the bottom of a WordPress page, with Reject all, Customize and Accept all buttons, and a YouTube embed replaced by a placeholder](docs/banner-bar-en.png)
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Cookie consent for WordPress without a plugin, in a single PHP file included from the theme's `functions.php` |
+| Who it is for | WordPress site owners and theme developers who need consent under LGPD, GDPR or CCPA/CPRA |
+| Problem it solves | Cookie consent and script blocking without installing a plugin or depending on an external service or library |
+| What it includes | Opt-in, opt-out and automatic consent models, Google Consent Mode v2, Global Privacy Control, blocking of scripts and embeds, consent log with CSV export, shortcodes and developer API |
+| Requirements | PHP 7.4+ and WordPress 5.9+ |
+| Runs on | Inside the WordPress theme, no external service, the only extra request is the country lookup in automatic mode, the raw IP is never stored |
+| Related surfaces | Google Consent Mode v2, Google Tag Manager, GA4 |
+| Limitations | It is a technical tool, not legal advice, and compliance depends on the configuration, the privacy policy and what the site does with the data |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | Cite this repository (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Features](#features)
 - [Install](#install)
 - [Consent models](#consent-models)
