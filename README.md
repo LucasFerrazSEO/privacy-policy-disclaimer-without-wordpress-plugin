@@ -13,7 +13,7 @@ service or library. It covers opt-in consent (LGPD, GDPR), opt-out notices
 scripts and embeds until consent, and a consent log wired into the
 WordPress privacy tools.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ![Cookie banner at the bottom of a WordPress page, with Reject all, Customize and Accept all buttons, and a YouTube embed replaced by a placeholder](docs/banner-bar-en.png)
 
@@ -30,7 +30,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Google Consent Mode v2, Google Tag Manager, GA4 |
 | Limitations | It is a technical tool, not legal advice, and compliance depends on the configuration, the privacy policy and what the site does with the data |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | Cite this repository (`CITATION.cff`) |
 
 ## Contents
@@ -236,10 +236,9 @@ file. The old code is in the Git history.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
 - [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (article on lucasferraz.com): how measurement breaks when the server decides by cookie whether to print GTM and the CDN caches the HTML, and the browser-side fix.
-- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (article on the Lucas Ferraz SEO blog): what an SEO plugin fills in on WordPress and what it does not decide.
 
 ## Related repositories
 

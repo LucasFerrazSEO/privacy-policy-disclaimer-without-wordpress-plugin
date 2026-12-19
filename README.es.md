@@ -14,7 +14,7 @@ Consent Mode v2, Global Privacy Control, el bloqueo de scripts y embeds
 hasta el consentimiento y un registro de consentimiento conectado a las
 herramientas de privacidad de WordPress.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ![Banner de cookies en la parte inferior de una página de WordPress, con los botones Reject all, Customize y Accept all, y un embed de YouTube reemplazado por un marcador](docs/banner-bar-en.png)
 
@@ -31,7 +31,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Google Consent Mode v2, Google Tag Manager, GA4 |
 | Limitaciones | Es una herramienta técnica, no asesoramiento legal, y el cumplimiento depende de la configuración, de la política de privacidad y de lo que el sitio hace con los datos |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | Cite this repository (`CITATION.cff`) |
 
 ## Contenido
@@ -244,10 +244,9 @@ nuevo. El código antiguo está en el historial de Git.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
 - [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (artículo en lucasferraz.com): cómo se rompe la medición cuando el servidor decide por la cookie si imprime GTM y la CDN guarda el HTML en caché, y la corrección en el navegador.
-- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (artículo del blog de Lucas Ferraz SEO): qué completa un plugin de SEO en WordPress y qué no decide.
 
 ## Repositorios relacionados
 

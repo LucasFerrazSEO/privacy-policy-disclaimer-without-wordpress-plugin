@@ -13,7 +13,7 @@ oposição (CCPA/CPRA), o Google Consent Mode v2 e o Global Privacy Control.
 Também bloqueia scripts e embeds até o aceite e mantém um registro de
 consentimento ligado às ferramentas de privacidade do WordPress.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ![Banner de cookies no rodapé de uma página WordPress, com os botões Recusar todos, Personalizar e Aceitar todos, e um vídeo do YouTube trocado por um aviso](docs/banner-barra-pt.png)
 
@@ -30,7 +30,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Google Consent Mode v2, Google Tag Manager, GA4 |
 | Limitações | É uma ferramenta técnica, não assessoria jurídica, e a conformidade depende da configuração, da política de privacidade e do que o site faz com os dados |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | Cite this repository (`CITATION.cff`) |
 
 ## Sumário
@@ -242,10 +242,9 @@ novo. O código antigo continua no histórico do Git.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
 - [Banner de cookies, cache do Cloudflare e GA4](https://lucasferraz.com/blog/consentimento-cache-e-trafego-de-ia/) (artigo no lucasferraz.com): como a medição quebra quando o servidor decide pelo cookie se imprime o GTM e a CDN cacheia o HTML, e a correção no navegador.
-- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (artigo do blog da Lucas Ferraz SEO): o que o plugin de SEO preenche no WordPress e o que ele não decide.
 
 ## Repositórios relacionados
 
